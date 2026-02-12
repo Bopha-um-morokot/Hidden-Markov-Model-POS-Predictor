@@ -1,0 +1,28 @@
+
+ Purpose: PSET 5 discussion report
+ Author: Emma Sun, Winter 2025, Dartmouth College
+ Author: Bopha Morokot Um, Winter 2025, Dartmouth College
+
+
++ Command line test report
+In training our model with sample sentence, most of them are very accurate. However, there is some error when it comes to more complex sentences
+or run-on sentence. For the thirds example, "Bopha" is tagged wrong as this name is not in our training data set. There is also inccurate if the
+sentence has a lot of punctuations in between (see example 3). This shows the flaws of the model that are trained on small and homogenous data sets.
+It can be improved with larger data sets of text.
+    1. (Correct tags: 10/10 💥)
+    emma went to the library and she studied computer science
+    🤖: emma/NP went/VD to/P the/DET library/N and/CNJ she/PRO studied/VD computer/N science/N
+
+    2. (Correct tags: 9/10, her should be a DET)
+    emma went to the dali lab to complete her assignment
+    🤖: emma/NP went/VD to/P the/DET dali/NP lab/N to/TO complete/V her/PRO assignment/N
+
+    3. (Correct tags: 6/10, "today" should be ADV, "Bopha" should be a NP, "her" should be PRO, "tired" should be ADJ)
+    Today, Bopha was doing her internship, and she was tired.
+    🤖: Today,/PRO Bopha/MOD was/V doing/VG her/PRO internship,/N and/CNJ she/PRO was/V tired./VN
+
++ Brown Test Report
+The Overall Accuracy is around 95%. It got about 32364.0 tags right and 1640.0 tags wrong. This 5% margin of error may be attributed to
+inconsistency in the data such as different punctuations [\/''``?] throughout the text files. Furthermore, there is might discrepancies in
+the way that the words are tagged leading to further inaccuracy. Words may also have multiple meaning when used in different context
+that the model might predict wrong when given complex sentences and paragraph.
